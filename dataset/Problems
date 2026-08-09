@@ -1,0 +1,55 @@
+Identify and justify at least 3 major data quality issues (missing values, outliers, inconsistent categories) and propose a cleaning strategy for each.
+
+Find the top 5 customers with the highest number of cancellations (customer-initiated) and calculate what percentage of their total bookings were cancelled.
+
+Determine which vehicle type has the highest driver cancellation rate and present the results as a percentage of total rides for that vehicle type.
+
+Build a logistic regression model to predict whether a booking will be Completed or not, using available features. Report the AUC-ROC score.
+
+Identify the top 10 pickup locations and visualize their ride counts using a horizontal bar chart.
+
+Analyze hourly demand patterns (number of rides per hour) and identify the time window with the highest cancellation rate.
+
+Plot Booking Value vs. Ride Distance, fit a regression line, and interpret the slope while identifying outliers.
+
+Conduct a t-test comparing Customer Ratings between Completed and Cancelled/Incomplete rides to check for significant differences.
+
+Group rides by driver rating buckets (1.0–2.0, 2.0–3.0, etc.) and calculate average ride distance and booking value. Identify the bucket contributing the most revenue.
+
+Perform text analysis (TF-IDF/word frequency) on cancellation reasons to extract the top 5 common reasons for cancellations.
+
+Group bookings by month and analyze seasonality trends. Identify the month with the highest revenue and highest cancellation rate.
+
+Detect anomalies in booking value compared to rides of similar distance using Z-score or IQR.
+
+Analyze payment method distribution and find which payment method is associated with the highest average rating.
+
+Calculate average revenue per ride for each vehicle type and determine which type is most profitable considering ride distance.
+
+Perform customer segmentation using K-Means clustering on ride frequency, average booking value, average distance, and cancellation rate. Interpret the clusters.
+
+Estimate potential revenue loss due to driver cancellations by assuming each cancelled ride would have earned the average booking value for its vehicle type.
+
+Build a model using Avg VTAT and Avg CTAT to predict ride completion time. Evaluate model performance using RMSE.
+
+Train a Random Forest classifier to predict ride completion and rank the top 5 most important features influencing completion.
+
+Define churn as customers with no booking in the last 60 days and build a churn prediction model using historical ride data.
+
+Design a Power BI/Tableau dashboard with at least 4 visualizations:
+
+Ride demand by time of day
+
+Top pickup/drop locations
+
+Cancellations by reason
+
+Revenue trends by vehicle type
+
+Instructions:
+
+You may use Python (Pandas, Matplotlib, Scikit-learn), SQL, and any BI Tool for analysis.
+
+Submit your notebook/code files, visualizations, and report in a well-organized format.
+
+Deadline: 15-09-2025
